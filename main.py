@@ -464,7 +464,7 @@ class GeneradorIA:
 
     def _inicializar(self):
         """Intenta conectar con Gemini, falla silenciosamente si no está disponible"""
-        if self.API_KEY == "AIzaSyCw-P9denVgmF6zoWWloDn3CGl8OrL0cBI":
+        if self.API_KEY == "TU_API_KEY_AQUI":
             print("⚠️  IA: Configura tu API key de Gemini en GeneradorIA.API_KEY para activar preguntas dinámicas.")
             return
 
